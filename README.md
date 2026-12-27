@@ -1,10 +1,19 @@
 # Java Practice ☕
 
-My Java problem-solving practice, organized by topic, to build my skills in data structures and algorithms.
+A collection of my Java solutions to programming problems, organized by topic.
 
-## 📚 Topics
+## 🎯 Why I Created This Repository
 
-| Topic | What I practise |
+- To strengthen my fundamentals in Java, data structures and algorithms
+- To prepare for placement coding rounds and technical interviews
+- To keep all my solutions in one place for revision
+- To track my progress through regular practice
+
+## 🗂️ How It Is Organized
+
+Each topic has its own folder, and each problem is saved as a separate `.java` file.
+
+| Topic | Concepts covered |
 |---|---|
 | Array | Traversal, searching, two pointers, sliding window |
 | String | Substrings, character counting, pattern problems |
@@ -12,32 +21,31 @@ My Java problem-solving practice, organized by topic, to build my skills in data
 | HashMap | Key-value lookup and frequency counting |
 | HashSet | Unique elements and duplicate checking |
 
-More topics will be added as I learn.
+Folders are added as solutions are uploaded.
 
-## 📁 Folder Structure
+## 💻 Coding Approach
 
-```
-JAVA_PRACTICE/
-├── README.md
-└── String/
-    └── longest_sub_string.java
-```
+1. Understand the problem, inputs and expected output
+2. Start with a simple solution
+3. Improve its time and space complexity
+4. Test with normal and edge cases (such as empty input)
+
+## 📝 Coding Guidelines I Aim to Follow
+
+- Use meaningful variable and method names
+- Keep the code properly indented and readable
+- Add short comments where the logic is not obvious
+- Choose the data structure that suits the problem
 
 ## ▶️ How to Run
 
+Requires the Java Development Kit (JDK).
+
 ```bash
-cd String
-javac longest_sub_string.java
-java longest_sub_string
+cd FolderName
+javac FileName.java
+java ClassName
 ```
-
-If the public class name is different from the file name, rename the file to match the class.
-
-## 🎯 Goals
-
-- Practise regularly
-- Write clean, readable code
-- Understand the time and space complexity of each solution
 
 ## 👤 Author
 
